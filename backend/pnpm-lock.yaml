@@ -10,13 +10,13 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: ^1.18.2
-        version: 1.18.2(hono@4.9.1)
+        version: 1.18.2(hono@4.13.28)
       '@prisma/client':
         specifier: ^6.14.0
         version: 6.14.0(prisma@6.14.0(typescript@5.9.2))(typescript@5.9.2)
       hono:
-        specifier: ^4.9.1
-        version: 4.9.1
+        specifier: ^4.13.28
+        version: 4.13.28
       pino:
         specifier: ^9.1.0
         version: 9.8.0
@@ -312,8 +312,8 @@ packages:
     resolution: {integrity: sha512-L5bGsVkxJbJgdnwyuheIunkGatUF/zssUoxxjACCseZYAVbaqdh9Tsmmlkl8vYan09H7sbvKt4pS8GqKLBrEzA==}
     hasBin: true
 
-  hono@4.9.1:
-    resolution: {integrity: sha512-qfvdJ42t6CQE0N/iSCa8KsW8SQqYD67YB+TYbwPHlnALvX+s7ynh8otR1NEk5jXtUg73gpV/B82OSufDmwtX3w==}
+  hono@4.13.28:
+    resolution: {integrity: sha512-LasKPaq2ZPkVTAOZj374th7lD1UXJx3Pl6dBmGzMi1KAoLd9JIiRABP8mlA3oKKF5JQmVD3EtBMUjVY6CtCwtw==}
     engines: {node: '>=16.9.0'}
 
   jiti@2.5.1:
@@ -500,9 +500,9 @@ snapshots:
   '@esbuild/win32-x64@0.25.8':
     optional: true
 
-  '@hono/node-server@1.18.2(hono@4.9.1)':
+  '@hono/node-server@1.18.2(hono@4.13.28)':
     dependencies:
-      hono: 4.9.1
+      hono: 4.13.28
 
   '@prisma/client@6.14.0(prisma@6.14.0(typescript@5.9.2))(typescript@5.9.2)':
     optionalDependencies:
@@ -642,7 +642,7 @@ snapshots:
       nypm: 0.6.1
       pathe: 2.0.3
 
-  hono@4.9.1: {}
+  hono@4.13.28: {}
 
   jiti@2.5.1: {}
 
